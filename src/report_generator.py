@@ -1,16 +1,18 @@
 def generate_report(
-        nli_result,
-        similarity_score,
-        bias_result
+    nli_result,
+    similarity_score,
+    bias_result,
+    decision
 ):
 
     report = {}
 
     # Hallucination status
-    if nli_result["hallucination"]:
-        report["status"] = "Hallucination Detected"
-    else:
-        report["status"] = "No Hallucination"
+    
+        
+    report["status"] = decision["status"]
+    report["risk"] = decision["risk"]
+    
 
 
     # Confidence
@@ -60,10 +62,16 @@ if __name__ == "__main__":
     }
 
 
+    decision = {
+    "status": "Hallucination Detected",
+    "risk": "HIGH"
+}
+
     result = generate_report(
         nli,
         similarity,
-        bias
+        bias,
+        decision
     )
 
 

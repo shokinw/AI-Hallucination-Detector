@@ -44,21 +44,14 @@ if st.button("🔍 Detect Hallucination"):
 
 
         # Status
-        if result["status"] == "Hallucination Detected":
+        risk = result["risk"]
 
-            st.error(
-                "❌ Hallucination Detected"
-            )
-
-            risk = "HIGH"
-
+        if risk == "HIGH":
+            st.error(f"❌ {result['status']}")
+        elif risk == "MEDIUM":
+            st.warning(f"⚠️ {result['status']}")
         else:
-
-            st.success(
-                "✅ No Hallucination Detected"
-            )
-
-            risk = "LOW"
+            st.success(f"✅ {result['status']}")
 
 
 
