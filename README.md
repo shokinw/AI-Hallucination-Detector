@@ -3,6 +3,8 @@
 An end-to-end AI application that detects whether an AI-generated response is factually grounded or hallucinated by combining Natural Language Inference (NLI), Semantic Similarity, and Bias Detection.
 
 ---
+LINK:
+https://hallucination-detector-samridhi.streamlit.app/
 
 # 📌 Problem Statement
 
@@ -63,6 +65,7 @@ A Decision Engine combines these signals to generate the final hallucination rep
 ```
 
 ---
+
 
 # 🛠️ Tech Stack
 
