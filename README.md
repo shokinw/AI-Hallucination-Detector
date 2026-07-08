@@ -66,6 +66,11 @@ A Decision Engine combines these signals to generate the final hallucination rep
 
 ---
 
+<img width="1915" height="977" alt="Screenshot 2026-07-08 233515" src="https://github.com/user-attachments/assets/1b5bad5d-4db9-41e5-b8e7-78fca7966b8d" />
+<img width="1918" height="961" alt="Screenshot 2026-07-08 233653" src="https://github.com/user-attachments/assets/12ac5680-8d44-4291-a225-bb47d5c5bb2b" />
+<img width="1918" height="958" alt="Screenshot 2026-07-08 233639" src="https://github.com/user-attachments/assets/a929e400-3cb8-4cfe-bf62-808c52ede74e" />
+<img width="1917" height="982" alt="Screenshot 2026-07-08 233633" src="https://github.com/user-attachments/assets/841043ab-73ea-4f42-971e-73f0ce517fdc" />
+
 
 # 🛠️ Tech Stack
 
